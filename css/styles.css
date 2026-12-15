@@ -337,6 +337,8 @@ img { max-width: 100%; display: block; }
 .ph:hover { border-color: rgba(247,148,29,.4); }
 .ph--tall { grid-row: span 2; }
 .ph--wide { grid-column: span 2; }
+.ph--photo { padding: 0; overflow: hidden; }
+.ph--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
 /* ---------- quotes ---------- */
 .quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
